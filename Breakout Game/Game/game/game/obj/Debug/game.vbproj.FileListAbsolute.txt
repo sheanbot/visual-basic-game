@@ -1,0 +1,36 @@
+D:\New folder\game\game\bin\Debug\game.exe.config
+D:\New folder\game\game\bin\Debug\game.exe
+D:\New folder\game\game\bin\Debug\game.pdb
+D:\New folder\game\game\bin\Debug\game.xml
+D:\New folder\game\game\obj\Debug\game.vbproj.AssemblyReference.cache
+D:\New folder\game\game\obj\Debug\game.Form1.resources
+D:\New folder\game\game\obj\Debug\game.Resources.resources
+D:\New folder\game\game\obj\Debug\game.vbproj.GenerateResource.cache
+D:\New folder\game\game\obj\Debug\game.vbproj.CoreCompileInputs.cache
+D:\New folder\game\game\obj\Debug\game.exe
+D:\New folder\game\game\obj\Debug\game.xml
+D:\New folder\game\game\obj\Debug\game.pdb
+C:\Users\HP VICTUS\Downloads\game (1)\game\game\bin\Debug\game.exe.config
+C:\Users\HP VICTUS\Downloads\game (1)\game\game\bin\Debug\game.exe
+C:\Users\HP VICTUS\Downloads\game (1)\game\game\bin\Debug\game.pdb
+C:\Users\HP VICTUS\Downloads\game (1)\game\game\bin\Debug\game.xml
+C:\Users\HP VICTUS\Downloads\game (1)\game\game\obj\Debug\game.vbproj.AssemblyReference.cache
+C:\Users\HP VICTUS\Downloads\game (1)\game\game\obj\Debug\game.Form1.resources
+C:\Users\HP VICTUS\Downloads\game (1)\game\game\obj\Debug\game.Resources.resources
+C:\Users\HP VICTUS\Downloads\game (1)\game\game\obj\Debug\game.vbproj.GenerateResource.cache
+C:\Users\HP VICTUS\Downloads\game (1)\game\game\obj\Debug\game.vbproj.CoreCompileInputs.cache
+C:\Users\HP VICTUS\Downloads\game (1)\game\game\obj\Debug\game.exe
+C:\Users\HP VICTUS\Downloads\game (1)\game\game\obj\Debug\game.xml
+C:\Users\HP VICTUS\Downloads\game (1)\game\game\obj\Debug\game.pdb
+C:\Users\HP VICTUS\Downloads\Breakout Game\Breakout Game\Game\game\game\bin\Debug\game.exe.config
+C:\Users\HP VICTUS\Downloads\Breakout Game\Breakout Game\Game\game\game\bin\Debug\game.exe
+C:\Users\HP VICTUS\Downloads\Breakout Game\Breakout Game\Game\game\game\bin\Debug\game.pdb
+C:\Users\HP VICTUS\Downloads\Breakout Game\Breakout Game\Game\game\game\bin\Debug\game.xml
+C:\Users\HP VICTUS\Downloads\Breakout Game\Breakout Game\Game\game\game\obj\Debug\game.vbproj.AssemblyReference.cache
+C:\Users\HP VICTUS\Downloads\Breakout Game\Breakout Game\Game\game\game\obj\Debug\game.Form1.resources
+C:\Users\HP VICTUS\Downloads\Breakout Game\Breakout Game\Game\game\game\obj\Debug\game.Resources.resources
+C:\Users\HP VICTUS\Downloads\Breakout Game\Breakout Game\Game\game\game\obj\Debug\game.vbproj.GenerateResource.cache
+C:\Users\HP VICTUS\Downloads\Breakout Game\Breakout Game\Game\game\game\obj\Debug\game.vbproj.CoreCompileInputs.cache
+C:\Users\HP VICTUS\Downloads\Breakout Game\Breakout Game\Game\game\game\obj\Debug\game.exe
+C:\Users\HP VICTUS\Downloads\Breakout Game\Breakout Game\Game\game\game\obj\Debug\game.xml
+C:\Users\HP VICTUS\Downloads\Breakout Game\Breakout Game\Game\game\game\obj\Debug\game.pdb
